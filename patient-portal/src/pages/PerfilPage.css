@@ -1,0 +1,162 @@
+/* PerfilPage.css */
+.perfil-page {
+  padding: 30px;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.perfil-header {
+  margin-bottom: 30px;
+}
+
+.welcome-card {
+  background: white;
+  border: 2px solid #e9ecef;
+  border-radius: 12px;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  max-width: 600px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.welcome-icon {
+  font-size: 64px;
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  border: 2px solid #e9ecef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 100px;
+  min-height: 100px;
+}
+
+.welcome-content h1 {
+  margin: 0 0 8px 0;
+  color: #212529;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.welcome-content p {
+  margin: 0;
+  color: #6c757d;
+  font-size: 16px;
+}
+
+.perfil-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+}
+
+.perfil-card {
+  background: white;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.perfil-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transform: translateY(-1px);
+}
+
+.card-header {
+  background: #f8f9fa;
+  padding: 15px 20px;
+  border-bottom: 1px solid #e9ecef;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.card-icon {
+  font-size: 18px;
+}
+
+.card-title {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: #495057;
+  letter-spacing: 0.5px;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card-value {
+  margin: 0;
+  font-size: 16px;
+  color: #212529;
+  font-weight: 500;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .perfil-page {
+    padding: 20px 15px;
+  }
+  
+  .welcome-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 25px 20px;
+  }
+  
+  .welcome-icon {
+    font-size: 48px;
+    min-width: 80px;
+    min-height: 80px;
+    padding: 15px;
+  }
+  
+  .welcome-content h1 {
+    font-size: 24px;
+  }
+  
+  .perfil-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .card-header {
+    padding: 12px 15px;
+  }
+  
+  .card-content {
+    padding: 15px;
+  }
+  
+  .card-value {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .perfil-page {
+    padding: 15px 10px;
+  }
+  
+  .welcome-card {
+    padding: 20px 15px;
+  }
+  
+  .welcome-content h1 {
+    font-size: 22px;
+  }
+  
+  .welcome-content p {
+    font-size: 14px;
+  }
+}
